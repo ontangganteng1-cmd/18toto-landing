@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>18TOTO - Panduan Komplet Strategi Jitu Menguasai Arena Game Terbaru</title>
+    <meta name="description" content="18TOTO panduan lengkap strategi jitu untuk menguasai arena game terbaru. Tips, trik, dan strategi terbaik dari para pemain profesional.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0e17;
+            color: #e0e0e0;
+            line-height: 1.7;
+        }
+        /* Header */
+        .hero {
+            background: linear-gradient(135deg, #0f1923 0%, #1a1a2e 30%, #16213e 60%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(228,175,47,0.05) 0%, transparent 50%);
+            animation: rotate 20s linear infinite;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .hero-content { position: relative; z-index: 2; max-width: 900px; }
+        .brand {
+            font-size: 4.5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #e4af2f, #f7d774, #e4af2f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 6px;
+            text-shadow: 0 0 40px rgba(228,175,47,0.3);
+            margin-bottom: 1rem;
+        }
+        .hero h2 {
+            font-size: 1.6rem;
+            color: #c0c0c0;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        .cta-btn {
+            display: inline-block;
+            padding: 18px 50px;
+            background: linear-gradient(135deg, #e4af2f, #d4a017);
+            color: #0a0e17;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 25px rgba(228,175,47,0.3);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(228,175,47,0.5);
+        }
+        /* Stats */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        .stat-item { text-align: center; }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #e4af2f;
+        }
+        .stat-label { font-size: 0.9rem; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1rem 2rem;
+            background: rgba(10,14,23,0.95);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(228,175,47,0.2);
+        }
+        .nav-brand {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #e4af2f;
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: #e4af2f; }
+        /* Sections */
+        section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+        .section-title span { color: #e4af2f; }
+        .section-subtitle {
+            text-align: center;
+            color: #888;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: linear-gradient(145deg, #131a2b, #0f1623);
+            border: 1px solid rgba(228,175,47,0.15);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: all 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(228,175,47,0.4);
+            box-shadow: 0 10px 40px rgba(228,175,47,0.1);
+        }
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            font-size: 1.3rem;
+            color: #e4af2f;
+            margin-bottom: 0.8rem;
+        }
+        .card p { color: #999; font-size: 0.95rem; }
+        /* Article */
+        .article-section {
+            background: linear-gradient(180deg, #0d1220, #0a0e17);
+        }
+        .article-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+        .article-content h2 {
+            font-size: 2rem;
+            color: #e4af2f;
+            margin: 2.5rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(228,175,47,0.2);
+        }
+        .article-content h3 {
+            font-size: 1.4rem;
+            color: #fff;
+            margin: 2rem 0 0.8rem;
+        }
+        .article-content p {
+            margin-bottom: 1.2rem;
+            color: #bbb;
+            font-size: 1.05rem;
+        }
+        .article-content ul, .article-content ol {
+            margin: 1rem 0 1.5rem 1.5rem;
+            color: #bbb;
+        }
+        .article-content li { margin-bottom: 0.6rem; font-size: 1.05rem; }
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(228,175,47,0.1), rgba(228,175,47,0.05));
+            border-left: 4px solid #e4af2f;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+        .highlight-box p { color: #ddd; margin: 0; }
+        /* Steps */
+        .steps { counter-reset: step; }
+        .step {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            align-items: flex-start;
+        }
+        .step-number {
+            flex-shrink: 0;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #e4af2f, #d4a017);
+            color: #0a0e17;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+        .step-content h3 { color: #fff; margin-bottom: 0.5rem; font-size: 1.2rem; }
+        .step-content p { color: #999; }
+        /* Table */
+        .strategy-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        .strategy-table th {
+            background: linear-gradient(135deg, #e4af2f, #d4a017);
+            color: #0a0e17;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 700;
+        }
+        .strategy-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            color: #bbb;
+        }
+        .strategy-table tr:hover td { background: rgba(228,175,47,0.05); }
+        /* FAQ */
+        .faq-item {
+            background: #131a2b;
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-question:hover { color: #e4af2f; }
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            color: #999;
+            display: none;
+        }
+        .faq-item.active .faq-answer { display: block; }
+        .faq-item.active .faq-toggle { transform: rotate(45deg); }
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: #e4af2f;
+            transition: transform 0.3s;
+        }
+        /* Footer */
+        footer {
+            background: #080b12;
+            border-top: 1px solid rgba(228,175,47,0.15);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        .footer-brand { font-size: 2rem; font-weight: 800; color: #e4af2f; margin-bottom: 1rem; }
+        footer p { color: #555; font-size: 0.9rem; margin-bottom: 0.5rem; }
+        footer a { color: #e4af2f; text-decoration: none; }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .brand { font-size: 2.8rem; }
+            .hero h2 { font-size: 1.2rem; }
+            .stats { gap: 1.5rem; }
+            .stat-number { font-size: 1.8rem; }
+            .section-title { font-size: 1.8rem; }
+            .nav-links { display: none; }
+            .step { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#" class="nav-brand">18TOTO</a>
+    <div class="nav-links">
+        <a href="#strategi">Strategi</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#tips">Tips Pro</a>
+        <a href="#faq">FAQ</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-content">
+        <div class="brand">18TOTO</div>
+        <h2>Panduan Komplet Strategi Jitu<br>Menguasai Arena Game Terbaru</h2>
+        <p style="color:#888; margin-bottom:2rem; font-size:1rem;">Kuasai setiap arena dengan strategi yang telah terbukti efektif. Panduan lengkap dari dasar hingga level profesional.</p>
+        <a href="#panduan" class="cta-btn">Baca Panduan Lengkap</a>
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">50K+</div>
+                <div class="stat-label">Pemain Aktif</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">200+</div>
+                <div class="stat-label">Strategi Terbukti</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Tingkat Keberhasilan</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Dukungan Tim</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Strategi Section -->
+<section id="strategi">
+    <h2 class="section-title">Strategi <span>Unggulan</span></h2>
+    <p class="section-subtitle">Empat pilar utama untuk mendominasi setiap permainan</p>
+    <div class="card-grid">
+        <div class="card">
+            <div class="card-icon">&#9876;</div>
+            <h3>Analisis Pola Permainan</h3>
+            <p>Pelajari pola dan tren yang muncul dalam setiap sesi permainan. Pemahaman mendalam tentang pola akan memberikan keunggulan signifikan di arena kompetitif.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">&#9881;</div>
+            <h3>Manajemen Sumber Daya</h3>
+            <p>Kelola sumber daya dengan bijak menggunakan teknik alokasi yang efisien. Strategi pengelolaan yang tepat adalah kunci bertahan dalam jangka panjang.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">&#9733;</div>
+            <h3>Timing yang Tepat</h3>
+            <p>Ketahui kapan harus bertindak agresif dan kapan harus menunggu. Timing yang sempurna membedakan pemain biasa dari pemain profesional.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">&#9730;</div>
+            <h3>Adaptasi Dinamis</h3>
+            <p>Kemampuan beradaptasi dengan cepat terhadap perubahan kondisi arena. Fleksibilitas strategi adalah senjata rahasia para juara.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Panduan Lengkap -->
+<div class="article-section" id="panduan">
+    <div class="article-content">
+        <h2 class="section-title" style="text-align:left; border:none; padding:0;">Panduan <span>Lengkap</span> 18TOTO</h2>
+
+        <h2>1. Memahami Dasar-Dasar Arena Game</h2>
+        <p>Sebelum terjun ke arena kompetitif, penting untuk memahami mekanisme dasar yang menjadi fondasi setiap permainan di platform 18TOTO. Arena game terbaru menghadirkan berbagai fitur inovatif yang membutuhkan pemahaman mendalam.</p>
+        <p>Setiap arena memiliki karakteristik unik yang mempengaruhi strategi yang harus diterapkan. Pemain yang memahami nuansa setiap arena akan memiliki keunggulan kompetitif yang signifikan dibandingkan pemain yang hanya mengandalkan keberuntungan.</p>
+
+        <div class="highlight-box">
+            <p><strong>Prinsip Utama:</strong> Pemahaman mendalam tentang mekanisme dasar game adalah investasi terbaik sebelum menerapkan strategi apapun. Tanpa fondasi yang kuat, strategi paling canggih sekalipun tidak akan memberikan hasil optimal.</p>
+        </div>
+
+        <h2>2. Strategi Pemula: Langkah Pertama Menuju Kemenangan</h2>
+        <p>Bagi pemain baru, memulai dengan strategi yang tepat akan menghemat waktu dan mempercepat kurva pembelajaran. Berikut adalah langkah-langkah fundamental yang harus dikuasai:</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Observasi dan Pembelajaran</h3>
+                    <p>Luangkan waktu untuk mengamati pola permainan sebelum mulai bermain aktif. Catat tren yang muncul dan identifikasi peluang terbaik.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Mulai dengan Skala Kecil</h3>
+                    <p>Jangan langsung terjun ke arena besar. Mulailah dari arena dengan level rendah untuk mengasah keterampilan dan membangun kepercayaan diri.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Evaluasi dan Perbaikan</h3>
+                    <p>Setelah setiap sesi, evaluasi performa Anda. Identifikasi apa yang berhasil dan apa yang perlu diperbaiki untuk sesi berikutnya.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Tingkatkan Secara Bertahap</h3>
+                    <p>Seiring pengalaman bertambah, tingkatkan level permainan secara bertahap. Konsistensi lebih penting daripada lompatan besar yang berisiko.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>3. Strategi Menengah: Meningkatkan Performa</h2>
+        <p>Setelah menguasai dasar-dasar, saatnya beralih ke strategi yang lebih canggih. Pada level menengah, pemain perlu mengembangkan kemampuan analitis yang lebih tajam dan mulai menerapkan teknik-teknik lanjutan.</p>
+
+        <h3>Teknik Analisis Pola</h3>
+        <p>Analisis pola adalah kemampuan kritis yang membedakan pemain menengah dari pemula. Dengan mengidentifikasi pola berulang, Anda dapat membuat keputusan yang lebih akurat dan meningkatkan peluang keberhasilan secara signifikan.</p>
+        <ul>
+            <li><strong>Pattern Recognition</strong> - Identifikasi pola berulang dalam data historis permainan</li>
+            <li><strong>Trend Analysis</strong> - Analisis tren jangka pendek dan jangka panjang</li>
+            <li><strong>Statistical Approach</strong> - Gunakan pendekatan statistik untuk validasi prediksi</li>
+            <li><strong>Risk Assessment</strong> - Evaluasi tingkat risiko setiap keputusan</li>
+        </ul>
+
+        <h3>Manajemen Risiko</h3>
+        <p>Salah satu aspek terpenting dalam strategi menengah adalah kemampuan mengelola risiko secara efektif. Pemain yang sukses bukan yang selalu menang, tetapi yang tahu cara meminimalkan kerugian saat kondisi tidak menguntungkan.</p>
+
+        <table class="strategy-table">
+            <tr>
+                <th>Level Risiko</th>
+                <th>Strategi</th>
+                <th>Target</th>
+            </tr>
+            <tr>
+                <td>Rendah</td>
+                <td>Konservatif - fokus konsistensi</td>
+                <td>Pertumbuhan stabil 5-10%</td>
+            </tr>
+            <tr>
+                <td>Menengah</td>
+                <td>Balanced - kombinasi aman dan agresif</td>
+                <td>Pertumbuhan moderat 15-25%</td>
+            </tr>
+            <tr>
+                <td>Tinggi</td>
+                <td>Agresif - peluang besar, risiko besar</td>
+                <td>Pertumbuhan tinggi 30%+</td>
+            </tr>
+        </table>
+
+        <h2>4. Strategi Lanjutan: Level Profesional</h2>
+        <p>Strategi level profesional membutuhkan kombinasi pengalaman, disiplin, dan pengetahuan mendalam tentang dinamika arena. Pada level ini, setiap keputusan harus didasarkan pada data dan analisis yang komprehensif.</p>
+
+        <h3>Multi-Arena Strategy</h3>
+        <p>Pemain profesional tidak hanya menguasai satu arena, tetapi mampu bermain efektif di berbagai arena secara bersamaan. Diversifikasi arena membantu mengoptimalkan peluang dan menyebarkan risiko.</p>
+
+        <h3>Psychological Edge</h3>
+        <p>Di level tertinggi, keunggulan psikologis menjadi faktor penentu. Kemampuan menjaga ketenangan di bawah tekanan, membuat keputusan rasional saat emosi memuncak, dan tetap disiplin pada rencana yang telah ditetapkan adalah ciri khas pemain profesional.</p>
+
+        <div class="highlight-box">
+            <p><strong>Tips Pro:</strong> Pemain profesional selalu memiliki rencana cadangan. Mereka tidak hanya memikirkan skenario terbaik, tetapi juga mempersiapkan diri untuk skenario terburuk. Fleksibilitas mental adalah kunci kesuksesan jangka panjang.</p>
+        </div>
+
+        <h2>5. Tips dan Trik Eksklusif</h2>
+        <ol>
+            <li><strong>Jaga Konsistensi</strong> - Konsistensi mengalahkan intensitas. Lebih baik bermain rutin dengan hasil stabil daripada sesekali dengan hasil fluktuatif.</li>
+            <li><strong>Buat Catatan</strong> - Dokumentasikan setiap sesi permainan. Data pribadi adalah sumber insight paling berharga.</li>
+            <li><strong>Pelajari dari yang Terbaik</strong> - Amati dan pelajari strategi pemain top. Adaptasi teknik mereka sesuai gaya bermain Anda.</li>
+            <li><strong>Kontrol Emosi</strong> - Jangan biarkan emosi mendikte keputusan. Tetap rasional dan berpegang pada rencana.</li>
+            <li><strong>Update Pengetahuan</strong> - Arena game terus berkembang. Pastikan Anda selalu up-to-date dengan perubahan dan fitur terbaru.</li>
+            <li><strong>Networking</strong> - Bergabung dengan komunitas pemain untuk berbagi pengalaman dan strategi.</li>
+        </ol>
+
+        <h2>6. Kesalahan yang Harus Dihindari</h2>
+        <p>Menghindari kesalahan umum sama pentingnya dengan menerapkan strategi yang tepat. Berikut adalah kesalahan fatal yang sering dilakukan pemain:</p>
+        <ul>
+            <li>Bermain tanpa rencana atau strategi yang jelas</li>
+            <li>Mengabaikan manajemen sumber daya</li>
+            <li>Terlalu agresif tanpa perhitungan yang matang</li>
+            <li>Tidak mau belajar dari kekalahan</li>
+            <li>Mengikuti tren secara membabi buta tanpa analisis sendiri</li>
+            <li>Mengabaikan pentingnya istirahat dan recovery mental</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Tips Pro Section -->
+<section id="tips">
+    <h2 class="section-title">Tips dari <span>Pemain Pro</span></h2>
+    <p class="section-subtitle">Rahasia sukses yang dibagikan oleh pemain berpengalaman</p>
+    <div class="card-grid">
+        <div class="card">
+            <div class="card-icon">&#128202;</div>
+            <h3>Data-Driven Decision</h3>
+            <p>Setiap keputusan harus didasarkan pada data, bukan asumsi. Kumpulkan, analisis, dan gunakan data untuk memaksimalkan setiap peluang yang ada.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">&#128170;</div>
+            <h3>Mental Fortitude</h3>
+            <p>Bangun ketahanan mental untuk menghadapi situasi sulit. Pemain terbaik adalah mereka yang bisa bangkit dari kekalahan dengan lebih kuat.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">&#128640;</div>
+            <h3>Continuous Improvement</h3>
+            <p>Jangan pernah puas dengan pencapaian saat ini. Selalu cari cara untuk meningkatkan strategi dan keterampilan Anda secara berkelanjutan.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq">
+    <h2 class="section-title">Pertanyaan <span>Umum</span></h2>
+    <p class="section-subtitle">Jawaban untuk pertanyaan yang sering diajukan</p>
+
+    <div class="faq-item active">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            Apakah panduan ini cocok untuk pemula?
+            <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+            <p>Ya, panduan ini dirancang untuk semua level pemain, mulai dari pemula hingga profesional. Setiap bagian disusun secara bertahap sehingga pemula dapat mengikuti dengan mudah dan pemain berpengalaman tetap mendapatkan insight baru.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            Berapa lama waktu yang dibutuhkan untuk menguasai strategi ini?
+            <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+            <p>Waktu yang dibutuhkan bervariasi tergantung dedikasi dan konsistensi latihan. Rata-rata, pemain membutuhkan 2-4 minggu untuk memahami dasar-dasar dan 2-3 bulan untuk menguasai strategi lanjutan dengan praktik rutin.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            Apakah strategi ini masih relevan dengan update terbaru?
+            <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+            <p>Panduan ini diperbarui secara berkala mengikuti perkembangan terbaru. Prinsip-prinsip dasar yang dibahas bersifat universal dan tetap relevan meskipun terjadi update pada mekanisme permainan.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            Bagaimana cara bergabung dengan komunitas 18TOTO?
+            <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+            <p>Anda dapat bergabung dengan komunitas kami melalui platform media sosial resmi 18TOTO. Di sana Anda bisa berdiskusi, berbagi pengalaman, dan mendapatkan tips terbaru dari sesama pemain.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-brand">18TOTO</div>
+    <p>Panduan Komplet Strategi Jitu Menguasai Arena Game Terbaru</p>
+    <p style="margin-top:1rem;">&copy; 2026 18TOTO. All Rights Reserved.</p>
+    <p style="margin-top:0.5rem; font-size:0.8rem; color:#444;">Disclaimer: Panduan ini bersifat edukatif dan informatif.</p>
+</footer>
+
+<script>
+function toggleFaq(el) {
+    const item = el.parentElement;
+    const wasActive = item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+    if (!wasActive) item.classList.add('active');
+}
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+
+</body>
+</html>
